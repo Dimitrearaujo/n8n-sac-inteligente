@@ -163,3 +163,5 @@ Gmail Trigger (1min polling)
 ---
 
 [← Back to profile](https://github.com/Dimitrearaujo)
+
+> **Nota:** a base de conhecimento embutida no agente e de uma empresa ficticia (EducaTech Cursos), criada apenas para demonstrar a tecnica. Nao contem dado, script ou material de nenhuma empresa real.
