@@ -1,6 +1,8 @@
 # 🎙️ SAC com Gravação Inteligente
 
 > Agente de atendimento ao cliente via **e-mail** com memória de contexto — responde automaticamente às mensagens do Gmail usando GPT e mantém histórico da conversa.
+>
+> Feito a partir de aula da Hashtag Treinamentos, com adaptações minhas.
 
 [![n8n](https://img.shields.io/badge/n8n-workflow-orange?logo=n8n)](https://n8n.io)
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?logo=openai)](https://openai.com)
@@ -113,6 +115,8 @@ Clique em **Activate** (canto superior direito) para iniciar o monitoramento.
 # 🎙️ Smart Recording Customer Support
 
 > Customer support agent via **email** with context memory — automatically replies to Gmail messages using GPT and keeps the conversation history.
+>
+> Built from a Hashtag Treinamentos class, with my own adaptations.
 
 ## 📌 What this workflow does
 
